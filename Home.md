@@ -1,1 +1,1 @@
-Welcome to the syng wiki!
+Welcome to the Syng Wiki! Here you will find information that will help you get started developing for Syng. See the [Getting Started](https://github.com/sotch-pr35mac/syng/wiki/Getting-Started) page for more details. 
