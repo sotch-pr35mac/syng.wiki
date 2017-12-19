@@ -1,4 +1,4 @@
-Welcome to Syng, here is a quick tutorial for helping you get started developing Syng. Before submitting a pull request for any new feature, please review the [contribution guidelines](https://github.com/sotch-pr35mac/syng/blob/master/CONTRIBUTING.md). 
+Welcome to Syng, here is a quick tutorial for helping you get started developing Syng. Before submitting a pull request for any new feature, please review the [contribution guidelines](https://github.com/sotch-pr35mac/syng/blob/master/CONTRIBUTING.md) and the [code of conduct](https://github.com/sotch-pr35mac/syng/blob/master/CODE_OF_CONDUCT.md). 
 
 ## Understanding the development structure
 #### Branches
