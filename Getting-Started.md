@@ -76,9 +76,9 @@ The next step after cloning is to create a feature branch for the feature being 
 When your feature is ready, you can create a [pull request](https://help.github.com/articles/creating-a-pull-request/) from your feature branch to the `develop` branch on this repository. Please make sure to a reasonable degree that your feature works on Mac, Windows, and Linux. Please do not build something that will only work for one system, without having an appropriate plan or alternative to get it to work on the other systems. 
 
 ## Starting Syng
-In order to start Syng, you have to have [Node](https://nodejs.org/en/) and [npm](https://www.npmjs.com/) installed. Once you have Node and npm installed, you can start Syng by navigating to the directory you cloned Syng into by the following commands:
-1. `npm install`
-2. `npm start`
+In order to start Syng, you have to have [Node](https://nodejs.org/en/) and [yarn](https://yarnpkg.com/en/) installed. Once you have Node and npm installed, you can start Syng by navigating to the directory you cloned Syng into by the following commands:
+1. `yarn install`
+2. `yarn start`
 
 To start Syng with developer tools, edit the file `app/src/main.js` to have the line 
 ```javascript
