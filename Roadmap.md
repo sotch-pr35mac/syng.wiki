@@ -9,6 +9,7 @@ This roadmap is a broad-outline of the features that may be in Syng's future. If
 - [ ] Word frequency (as described in #68)
 - [ ] Parts of Speech (as described in #61)
 - [ ] Handwriting Recognition (as described in #35)
+- [ ] Better Pinyin Detection (as described in #26)
 
 ### Syng Sync
 - [ ] Backup bookmarks to the cloud, and enable sync between multiple devices
