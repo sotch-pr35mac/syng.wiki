@@ -1,6 +1,6 @@
 # Syng Help Guide
-##### For Desktop Version 1.2.0
-##### Document Version 0.1.0
+##### For Desktop Version 1.3.0
+##### Document Version 0.2.0
 
 This guide outlines Syng's features and how to use them.
 
@@ -10,6 +10,7 @@ This guide outlines Syng's features and how to use them.
    - [Navigation](#navigation)
    - [Syng Menu](#syng-menu)
    - [Search](#search)
+   - [Reader](#yuedu)
    - [Bookmarks](#bookmarks)
    - [Study](#study)
    - [Tools](#tools)
@@ -26,6 +27,7 @@ This guide outlines Syng's features and how to use them.
    - [Convert between Simplified and Traditional characters](#character-converter)
    - [Get the Pinyin for a group of Chinese characters](#pinyinify)
    - [Turn Pinyin with tone numbers into Pinyin with tone marks](#prettify-pinyin)
+   - [Read a block of Chinese text](#yuedu)
 - [Known Issues](#known-issues)
 
 ---
@@ -116,7 +118,13 @@ Under the action buttons, sometimes there will appear a tag with relevant inform
 This is where you can read the English definitions for the current Chinese word. If a definition contains “CL:”, this means there are the possible Measure Words for the character.
 
 ##### Component Characters
-This section allows you to breakdown and inspect what characters make-up the current word. 
+This section allows you to breakdown and inspect what characters make-up the current word.
+
+### Reader
+ The reader section allows you to read a block of text, either pasted in from your clipboard or from a URL, both with a popup dictioary. You can read text from your clipboard by pasting in text you have already copied into the input field on the "Clipboard" section of the reader screen. Then after clicking "Read from Clipboard" you will be taken to the reading mode. You can read more about reading mode [here](#reading-mode). To read text from a website, you can click on the "Web" tab and paste a URL into the input field, then click "Read from Web", and you will be taken to the reading mode with the text content of the website displayed. You can read more about the reading mode [here](#reading-mode). Note, reading text from a webpage requires a network connection. Also note, large bodies of text may take a while to load since word boundaries have to be determined. Please be patient.
+
+#### Reading Mode
+In reading mode you can click on any Chinese word, and the definition for this word will popup in the dictionary listing below. The clicked on word will be highlighted to let you know where the word starts and ends. From the dictionary listing at the bottom, you can inspect a word's definitions and pinyin, as well as add it to your bookmarks or a custom list, view larger version of the characters and see stroke order animations, or have the word spoken out-loud to you. To exit reading mode, click on "Exit Reader" in the action bar at the top.
 
 ### Bookmarks
 The bookmarks section lets you refer back to characters that you have saved. You can also change to view a custom list by click the dropdown and selecting the list you would like to view, or you can also open the List Manager from this menu and create or delete lists. The Bookmarks section contains several parts:
@@ -215,3 +223,4 @@ Through this window you can create new lists, and delete lists. When you delete 
 
 ## Known Issues
 - Alert dialogs display squares instead of text on Fedora Linux.
+- Sometimes reading from webpages in Reader include some of the document's HTML code.
