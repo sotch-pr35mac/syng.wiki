@@ -1,6 +1,6 @@
 # Syng Help Guide
-##### For Desktop Version 1.3.0
-##### Document Version 0.2.0
+##### For Desktop Version 1.4.0
+##### Document Version 0.3.0
 
 This guide outlines Syng's features and how to use them.
 
