@@ -2,6 +2,9 @@ Welcome to Syng, here is a quick tutorial for helping you get started developing
 
 ## Understanding the development structure
 #### Branches
+
+__Notice: This information is out of date.__
+
 The first step is understanding the Syng repository development structure. Syng uses a three-branch development structure and `gh-pages`. The `gh-pages` branch is just the code for the [Syng website](http://syngdict.com). The structure of the three main branches are described in the table below.
 
 <table>
