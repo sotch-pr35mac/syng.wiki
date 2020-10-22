@@ -1,3 +1,5 @@
+## __Notice: This information is out of date.__
+
 #### About the Roadmap
 This roadmap is a broad-outline of the features that may be in Syng's future. If you are interested, you can contribute to the project by working on one of the points outlines below. The roadmap is subject to change, nothing here is guaranteed, and everything described here may take a very long time to develop.  
 
